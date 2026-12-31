@@ -1,21 +1,23 @@
-name: Build TieuVy 4Dong v2.6.1
+name: Build TieuVy Music
+
 on:
-  push:
-    branches: [ main ]
   workflow_dispatch:
+  push:
+    branches:
+      - develop_vn
 
 jobs:
   build:
     runs-on: ubuntu-latest
     container:
-      image: espressif/idf:release-v6.1
+      image: espressif/idf:release-v5.4
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
           submodules: recursive
 
-      - name: Build TieuVy 4 Dong
+      - name: Build TieuVy Vietnam Music
         shell: bash
         run: |
           source "$IDF_PATH/export.sh"
