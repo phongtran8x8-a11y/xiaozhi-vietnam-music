@@ -40,7 +40,7 @@ jobs:
           CFG
           idf.py reconfigure
           idf.py build
-          cd build && esptool.py --chip esp32s3 merge-bin -o full_tieuvy.bin @flash_args
+          cd build && esptool.py --chip esp32s3 merge_bin -o full_tieuvy.bin @flash_args
 
       - name: Upload full_tieuvy.bin
         uses: actions/upload-artifact@v4
