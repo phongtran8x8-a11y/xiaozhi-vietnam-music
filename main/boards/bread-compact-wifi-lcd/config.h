@@ -24,11 +24,11 @@
 #define DISPLAY_BACKLIGHT_PIN   GPIO_NUM_NC
 #define DISPLAY_BACKLIGHT_OUTPUT_INVERT false
 
-#define DISPLAY_CLK_PIN         GPIO_NUM_12
-#define DISPLAY_MOSI_PIN        GPIO_NUM_11
-#define DISPLAY_CS_PIN          GPIO_NUM_14
-#define DISPLAY_DC_PIN          GPIO_NUM_9
-#define DISPLAY_RST_PIN         GPIO_NUM_10
+#define DISPLAY_CLK_PIN         GPIO_NUM_40
+#define DISPLAY_MOSI_PIN        GPIO_NUM_41
+#define DISPLAY_CS_PIN          GPIO_NUM_45
+#define DISPLAY_DC_PIN          GPIO_NUM_47
+#define DISPLAY_RST_PIN         GPIO_NUM_21
 
 #define DISPLAY_WIDTH           240
 #define DISPLAY_HEIGHT          320
